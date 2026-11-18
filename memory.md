@@ -14,12 +14,16 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Current status
 
-- Rules defined in `AGENTS.md`. Design preview published, waiting for user approval. No website code yet.
+- Design approved. **Version 1 of the website is built**: 4 pages, responsive, working menu,
+  gallery, and contact form. Fill in the `[…]` placeholders before publishing.
 
 ## Decisions taken
 
 - Website fully in Spanish; code identifiers and comments in English.
 - Stack: plain HTML/CSS/JS + optional small libraries (AOS, Swiper, GLightbox).
+  v1 uses **no libraries**: scroll animations and the lightbox are written in vanilla JS.
+- Contact form has no server: on submit it validates, then opens WhatsApp (50685310460)
+  with the request pre-written. Can switch to an email service (e.g. Formspree) later.
 - Pages: Inicio, Servicios, Nosotros, Contacto.
 - Company: Grupo Rodel S.A., phone 8531-0460, service area: all of Costa Rica.
 - Tone: "usted".
@@ -31,10 +35,29 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
 - Email address, physical address, business hours, social media links.
 - Hosting / domain.
+- Photos are still JPG (no WebP converter on this PC) — convert to WebP before launch.
+- Whether to show the project video (`img/WhatsApp Video ... .mp4`) on the site.
 
 ---
 
 ## Log
+
+### 2026-11-18 — Website v1 built
+- Files created:
+  - `index.html` (Inicio), `servicios.html`, `nosotros.html`, `contacto.html`
+  - `css/styles.css`: all styles; design tokens as CSS variables at the top
+  - `js/main.js`: mobile menu, header shadow on scroll, scroll-reveal animations,
+    gallery lightbox (keyboard: Esc / ← / →), contact form validation + WhatsApp, footer year
+  - `img/proyectos/`: 8 project photos copied from `img/` with descriptive Spanish names
+- Every page has: top bar, sticky header, hamburger menu below 960px, footer,
+  floating WhatsApp button, skip link, Spanish SEO + Open Graph tags.
+- Servicios has anchors `#electricidad`, `#refrigeracion`, `#climatizacion`, `#galeria`
+  (cards on Inicio link to them).
+- Respects `prefers-reduced-motion`. Content stays visible if JS is off (`no-js` class).
+- Tested with headless Chrome: desktop 1440px and phone 390px, no horizontal overflow.
+- Placeholders to replace: `[XX]` years, `[XXX]` projects, company history (Nosotros),
+  `[CORREO]`, business hours.
+- Next steps: fill placeholders, transparent logo, WebP images, choose hosting.
 
 ### 2026-11-18 — Design preview
 - Company name corrected to **Grupo Rodel S.A.** (updated everywhere).
