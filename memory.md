@@ -39,7 +39,9 @@ Log of everything done on this project. **Update after every task** (newest entr
 ## Pending decisions
 
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
-- Email address, physical address, business hours, social media links.
+- Email address, physical address, business hours.
+- Social media: add icons linking to the company profiles (to do next session). Need which
+  networks + URLs, and where to place them (footer / top bar) — preview before coding.
 - Hosting / domain. Once known, make `og:image` URLs absolute (link previews need full URLs).
 - Whether to show the project video (`img/WhatsApp Video ... .mp4`) on the site.
 
@@ -52,7 +54,8 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Photos converted to WebP, old JPG copies removed, contact form moved to Web3Forms email,
   access key updated (details in the entries below).
 - Next session: send one test request with the new key; fill placeholders once the client
-  provides the data; transparent logo; choose hosting.
+  provides the data; transparent logo; choose hosting; add social media icons
+  (needs the client's profile links and design approval for placement, e.g. footer/top bar).
 
 ### 2026-11-23 — Contact form switched from WhatsApp to email (Web3Forms)
 - `js/main.js`: form now POSTs JSON to `https://api.web3forms.com/submit` with fetch (no reload).
