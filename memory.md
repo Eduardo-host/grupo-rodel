@@ -42,6 +42,12 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Log
 
+### 2026-11-23 — CLAUDE.md created
+- Created `CLAUDE.md`: imports `@AGENTS.md` and `@memory.md` so both load every session.
+- Session rules added: respond in English, HTML/CSS/JS only, keep the approved design,
+  and on "we're done for today" → update `memory.md` + commit (no push unless asked).
+- No rules duplicated from `AGENTS.md`.
+
 ### 2026-11-18 — Website v1 built
 - Files created:
   - `index.html` (Inicio), `servicios.html`, `nosotros.html`, `contacto.html`
