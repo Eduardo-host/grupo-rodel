@@ -2,7 +2,9 @@
    Grupo Rodel S.A. — site behaviour
    ========================================================================== */
 
-const WHATSAPP_NUMBER = "50685310460";
+const WEB3FORMS_ACCESS_KEY = "afb0b7f9-33d6-4bc8-adec-35cc51d5201d";
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const EMAIL_SUBJECT = "Nueva cotización - Grupo Rodel CR";
 
 document.documentElement.classList.remove("no-js");
 
@@ -162,8 +164,15 @@ function initContactForm() {
   if (!form) return;
 
   const success = document.getElementById("form-success");
-  const successName = document.getElementById("success-name");
   const resetBtn = document.getElementById("form-reset");
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const submitLabel = submitBtn.textContent;
+  const status = document.getElementById("form-status");
+
+  const setSending = (sending) => {
+    submitBtn.disabled = sending;
+    submitBtn.textContent = sending ? "Enviando..." : submitLabel;
+  };
 
   const rules = {
     nombre: (value) => value.trim().length >= 2,
@@ -188,8 +197,9 @@ function initContactForm() {
     });
   });
 
-  form.addEventListener("submit", (event) => {
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    status.hidden = true;
 
     const invalid = Object.keys(rules)
       .map((name) => form.elements[name])
@@ -201,21 +211,38 @@ function initContactForm() {
     }
 
     const data = new FormData(form);
-    const lines = [
-      "Hola Grupo Rodel, quisiera solicitar una cotización.",
-      "",
-      `Nombre: ${data.get("nombre").trim()}`,
-      `Teléfono: ${data.get("telefono").trim()}`,
-      data.get("correo").trim() ? `Correo: ${data.get("correo").trim()}` : "",
-      `Provincia: ${data.get("provincia")}`,
-      `Servicio: ${data.get("servicio")}`,
-      data.get("mensaje").trim() ? `Mensaje: ${data.get("mensaje").trim()}` : "",
-    ].filter((line, index) => line !== "" || index === 1);
+    const email = data.get("correo").trim();
+    const payload = {
+      access_key: WEB3FORMS_ACCESS_KEY,
+      subject: EMAIL_SUBJECT,
+      from_name: "Sitio web Grupo Rodel",
+      botcheck: data.get("botcheck") ? true : "",
+      "Nombre": data.get("nombre").trim(),
+      "Teléfono": data.get("telefono").trim(),
+      "Correo": email || "No indicado",
+      "Provincia": data.get("provincia"),
+      "Tipo de servicio": data.get("servicio"),
+      "Mensaje": data.get("mensaje").trim() || "Sin mensaje",
+    };
+    if (email) payload.replyto = email;
 
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
-    window.open(url, "_blank", "noopener");
+    setSending(true);
+    try {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error(result.message);
+    } catch {
+      status.hidden = false;
+      status.focus();
+      return;
+    } finally {
+      setSending(false);
+    }
 
-    successName.textContent = data.get("nombre").trim().split(" ")[0];
     form.hidden = true;
     success.hidden = false;
     success.focus();
@@ -223,6 +250,7 @@ function initContactForm() {
 
   resetBtn.addEventListener("click", () => {
     form.reset();
+    status.hidden = true;
     form.querySelectorAll(".has-error").forEach((field) => field.classList.remove("has-error"));
     success.hidden = true;
     form.hidden = false;

@@ -22,8 +22,9 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Website fully in Spanish; code identifiers and comments in English.
 - Stack: plain HTML/CSS/JS + optional small libraries (AOS, Swiper, GLightbox).
   v1 uses **no libraries**: scroll animations and the lightbox are written in vanilla JS.
-- Contact form has no server: on submit it validates, then opens WhatsApp (50685310460)
-  with the request pre-written. Can switch to an email service (e.g. Formspree) later.
+- Contact form sends by email through **Web3Forms** (fetch, no page reload). Access key is in
+  `js/main.js` (`WEB3FORMS_ACCESS_KEY`) — Web3Forms keys are public by design, not a secret.
+  Subject: "Nueva cotización - Grupo Rodel CR". On error it offers a WhatsApp link (8531-0460).
 - Pages: Inicio, Servicios, Nosotros, Contacto.
 - Company: Grupo Rodel S.A., phone 8531-0460, service area: all of Costa Rica.
 - Tone: "usted".
@@ -40,6 +41,20 @@ Log of everything done on this project. **Update after every task** (newest entr
 ---
 
 ## Log
+
+### 2026-11-23 — Contact form switched from WhatsApp to email (Web3Forms)
+- `js/main.js`: form now POSTs JSON to `https://api.web3forms.com/submit` with fetch (no reload).
+  Sends Nombre, Teléfono, Correo, Provincia, Tipo de servicio, Mensaje; subject
+  "Nueva cotización - Grupo Rodel CR"; `replyto` set when the visitor gives an email.
+  Button shows "Enviando..." and is disabled while sending. Same validation as before
+  (name required, 8-digit phone required, email optional but checked).
+- `contacto.html`: hidden `botcheck` honeypot checkbox (Web3Forms spam protection);
+  success message "¡Gracias! Le contactaremos pronto."; error message with WhatsApp link
+  to 8531-0460; form note updated.
+- `css/styles.css`: added `.form-status` (error text in `--color-error`).
+- Floating WhatsApp button unchanged.
+- Not yet tested with a real submission — send one test from the live page and confirm the
+  email arrives in the inbox tied to the Web3Forms key.
 
 ### 2026-11-23 — Old JPG copies removed
 - Deleted the 8 backup `.jpg` files from `img/proyectos/` (user's request); only `.webp` remains.

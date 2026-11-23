@@ -117,7 +117,9 @@
                 Mensaje
                 <textarea name="mensaje" rows="5" placeholder="Describa brevemente su proyecto o la falla que presenta su equipo."></textarea>
               </label>
-              <p class="form-note">Al enviar, se abrirá WhatsApp con su solicitud lista para mandar.</p>
+              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+              <p class="form-note">Recibiremos su solicitud por correo y le contactaremos pronto.</p>
+              <p class="form-status" id="form-status" role="alert" tabindex="-1" hidden>No pudimos enviar su solicitud. Por favor intente de nuevo o escríbanos por <a href="https://wa.me/50685310460" target="_blank" rel="noopener">WhatsApp al 8531-0460</a>.</p>
               <button type="submit" class="btn btn--primary btn--lg">Enviar solicitud</button>
             </div>
           </form>
@@ -126,8 +128,8 @@
             <span class="form-success__icon">
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
             </span>
-            <h2>¡Gracias, <span id="success-name"></span>!</h2>
-            <p>Su solicitud se abrió en WhatsApp. Envíe el mensaje y uno de nuestros técnicos le responderá pronto.</p>
+            <h2>¡Gracias!</h2>
+            <p>Le contactaremos pronto.</p>
             <button type="button" class="btn btn--dark" id="form-reset">Enviar otra solicitud</button>
           </div>
         </div>

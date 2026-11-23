@@ -1353,6 +1353,17 @@ a:hover {
   font-size: var(--fs-small);
 }
 
+.form-status {
+  color: var(--color-error);
+  font-size: var(--fs-small);
+  font-weight: 500;
+}
+
+.form-status a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .form-card .btn {
   align-self: flex-start;
 }
