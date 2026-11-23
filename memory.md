@@ -35,12 +35,20 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
 - Email address, physical address, business hours, social media links.
 - Hosting / domain.
-- Photos are still JPG (no WebP converter on this PC) — convert to WebP before launch.
 - Whether to show the project video (`img/WhatsApp Video ... .mp4`) on the site.
 
 ---
 
 ## Log
+
+### 2026-11-23 — Project photos converted to WebP
+- Converted the 8 photos in `img/proyectos/` to WebP (quality 80) with Node.js + sharp.
+  sharp was installed in a temporary folder only — it is not a project dependency.
+- Total size 1374 KB → 946 KB (−31%).
+- Original `.jpg` files kept in `img/proyectos/` as a backup (no longer referenced by the site).
+- All 36 image references in `index.html`, `servicios.html`, `nosotros.html`, `contacto.html`
+  (including `og:image`) now point to `.webp`.
+- Next: when adding new photos, convert them to WebP the same way.
 
 ### 2026-11-23 — CLAUDE.md created
 - Created `CLAUDE.md`: imports `@AGENTS.md` and `@memory.md` so both load every session.
