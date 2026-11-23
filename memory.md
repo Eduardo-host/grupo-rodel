@@ -53,8 +53,8 @@ Log of everything done on this project. **Update after every task** (newest entr
   to 8531-0460; form note updated.
 - `css/styles.css`: added `.form-status` (error text in `--color-error`).
 - Floating WhatsApp button unchanged.
-- Not yet tested with a real submission — send one test from the live page and confirm the
-  email arrives in the inbox tied to the Web3Forms key.
+- User tested a real submission: email arrived — form works.
+- Access key then replaced with a new key (`fc295325-…`) at the user's request.
 
 ### 2026-11-23 — Old JPG copies removed
 - Deleted the 8 backup `.jpg` files from `img/proyectos/` (user's request); only `.webp` remains.

@@ -2,7 +2,7 @@
    Grupo Rodel S.A. — site behaviour
    ========================================================================== */
 
-const WEB3FORMS_ACCESS_KEY = "afb0b7f9-33d6-4bc8-adec-35cc51d5201d";
+const WEB3FORMS_ACCESS_KEY = "fc295325-2d4e-4e56-9fd8-5c4bac96d93b";
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 const EMAIL_SUBJECT = "Nueva cotización - Grupo Rodel CR";
 
