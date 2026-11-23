@@ -41,6 +41,11 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Log
 
+### 2026-11-23 — Old JPG copies removed
+- Deleted the 8 backup `.jpg` files from `img/proyectos/` (user's request); only `.webp` remains.
+- They can be restored from git history (commit `ae97cba` or earlier) if ever needed.
+- The original source photos in `img/` (`.jpeg`) were not touched.
+
 ### 2026-11-23 — Project photos converted to WebP
 - Converted the 8 photos in `img/proyectos/` to WebP (quality 80) with Node.js + sharp.
   sharp was installed in a temporary folder only — it is not a project dependency.
