@@ -15,7 +15,12 @@ Log of everything done on this project. **Update after every task** (newest entr
 ## Current status
 
 - Design approved. **Version 1 of the website is built**: 4 pages, responsive, working menu,
-  gallery, and contact form. Fill in the `[…]` placeholders before publishing.
+  gallery, and contact form.
+- Project photos are WebP. Contact form sends email via Web3Forms (tested, working; new key
+  not yet re-tested with a submission).
+- Before publishing, fill in the placeholders: `[XX]` years and `[XXX]` projects (`index.html`),
+  `[CORREO]` (all footers + `contacto.html`), business hours (`contacto.html`, all footers),
+  company history (`nosotros.html`).
 
 ## Decisions taken
 
@@ -35,12 +40,19 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
 - Email address, physical address, business hours, social media links.
-- Hosting / domain.
+- Hosting / domain. Once known, make `og:image` URLs absolute (link previews need full URLs).
 - Whether to show the project video (`img/WhatsApp Video ... .mp4`) on the site.
 
 ---
 
 ## Log
+
+### 2026-11-23 — Session summary
+- Reviewed project status and listed the remaining placeholders (see Current status).
+- Photos converted to WebP, old JPG copies removed, contact form moved to Web3Forms email,
+  access key updated (details in the entries below).
+- Next session: send one test request with the new key; fill placeholders once the client
+  provides the data; transparent logo; choose hosting.
 
 ### 2026-11-23 — Contact form switched from WhatsApp to email (Web3Forms)
 - `js/main.js`: form now POSTs JSON to `https://api.web3forms.com/submit` with fetch (no reload).
