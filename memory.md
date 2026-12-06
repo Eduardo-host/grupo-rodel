@@ -54,6 +54,8 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Tried to open the site through the Claude in Chrome extension: `/chrome` did not connect
   (no browser tools in the session). Next time start with `claude --chrome` and Chrome open,
   extension signed in to the same Claude account.
+- `index.html` had been auto-formatted in an editor (lines re-wrapped, no content change);
+  committed. An added "HVAC" in the hero badge was removed at the user's request.
 - Next steps unchanged: test the form with the new key, social media icons, fill
   placeholders, transparent logo, hosting.
 
