@@ -42,6 +42,8 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Email address, physical address, business hours.
 - Social media: add icons linking to the company profiles (to do next session). Need which
   networks + URLs, and where to place them (footer / top bar) — preview before coding.
+- Git remote: none yet (repo is local only, branch `master`; `gh` CLI not installed). User will
+  create an empty GitHub repo and share the URL; don't push until they ask. Decide `master` vs `main`.
 - Hosting / domain. Once known, make `og:image` URLs absolute (link previews need full URLs).
 - Whether to show the project video (`img/WhatsApp Video ... .mp4`) on the site.
 
