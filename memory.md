@@ -49,6 +49,14 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Log
 
+### 2026-12-06 — Status review, Chrome connection attempt
+- Reviewed status and remaining work; no code changes.
+- Tried to open the site through the Claude in Chrome extension: `/chrome` did not connect
+  (no browser tools in the session). Next time start with `claude --chrome` and Chrome open,
+  extension signed in to the same Claude account.
+- Next steps unchanged: test the form with the new key, social media icons, fill
+  placeholders, transparent logo, hosting.
+
 ### 2026-11-23 — Session summary
 - Reviewed project status and listed the remaining placeholders (see Current status).
 - Photos converted to WebP, old JPG copies removed, contact form moved to Web3Forms email,
