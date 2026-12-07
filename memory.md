@@ -51,6 +51,11 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Log
 
+### 2026-12-06 — Servicios heading text
+- `servicios.html`: heading "Instalaciones eléctricas y tableros" → "Instalaciones eléctricas y control"
+  (user's request). Other "tableros" mentions (list items, meta, Inicio card, form option) unchanged.
+- Claude in Chrome still not connected this session; pages were opened with a plain Chrome launch.
+
 ### 2026-12-06 — Status review, Chrome connection attempt
 - Reviewed status and remaining work; no code changes.
 - Tried to open the site through the Claude in Chrome extension: `/chrome` did not connect
