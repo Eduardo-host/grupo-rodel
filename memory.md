@@ -44,6 +44,8 @@ Log of everything done on this project. **Update after every task** (newest entr
   (Old number 8531-0460 retired 2026-12-07.)
 - Social media: Instagram https://www.instagram.com/grupo_rodelcr/ · Facebook
   https://www.facebook.com/profile.php?id=61575425633390
+- GitHub: https://github.com/Eduardo-host/grupo-rodel (remote `origin`, branch `main`).
+  Push only when the user asks.
 - Tone: "usted".
 - Colors from the logo: navy #1F2A33, yellow #F5B82E, blue #2F6DB5, gray #8A949C.
 - Fonts: Montserrat (headings) + Inter (body).
@@ -54,14 +56,18 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Physical address (not on the site yet).
 - Structured data: no JSON-LD yet. Could add a `LocalBusiness` block (name, phone, email,
   hours, `sameAs` with Instagram + Facebook) for better Google results.
-- Git remote: none yet (repo is local only, branch `master`; `gh` CLI not installed). User will
-  create an empty GitHub repo and share the URL; don't push until they ask. Decide `master` vs `main`.
 - Hosting / domain. Once known, make `og:image` URLs absolute (link previews need full URLs).
 - Whether to show the project video (`img/WhatsApp Video ... .mp4`) on the site.
 
 ---
 
 ## Log
+
+### 2026-12-08 — Project pushed to GitHub
+- Added `.gitignore` (node_modules, temp/log files, editor/OS files, .env, Claude local settings).
+- Branch renamed `master` → `main`; remote `origin` = https://github.com/Eduardo-host/grupo-rodel.git;
+  pushed. Secret scan before push: clean (Web3Forms key is public by design).
+- Next: enable GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/ (root)`).
 
 ### 2026-12-08 — Control panel photo resized
 - `img/proyectos/panel-control.webp` resized 7008×4672 → 2400×1600 (WebP q80),

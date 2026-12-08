@@ -1,0 +1,22 @@
+# Dependencies (tools like sharp are installed outside the project)
+node_modules/
+
+# Temporary and log files
+*.tmp
+*.temp
+*.log
+*~
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment files
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json
