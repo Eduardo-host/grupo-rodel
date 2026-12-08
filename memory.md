@@ -21,6 +21,11 @@ Log of everything done on this project. **Update after every task** (newest entr
 - Client contact data filled in (phone 6287-8128, ventas@rodelcr.com, hours, 20+ years,
   100+ projects). Hero photo is the storefront (`img/proyectos/local-grupo-rodel.webp`).
 - Only placeholder left: company history `[Historia de la empresa…]` (`nosotros.html`).
+- Instagram + Facebook icons (brand colors) in all footers and the Contacto card.
+- `img/` now holds only what the site uses (logo, 11 WebP photos) plus the project video.
+- Claude in Chrome works when the session is started with `claude --chrome`. The extension
+  can't open `file://` pages: serve the site on http://localhost:8080 with a small Node static
+  server (scratchpad script, not part of the project).
 
 ## Decisions taken
 
@@ -55,6 +60,14 @@ Log of everything done on this project. **Update after every task** (newest entr
 ---
 
 ## Log
+
+### 2026-12-07 — Session summary
+- Client updates: phone 6287-8128 / WhatsApp, ventas@rodelcr.com, hours, 20+ / 100+ stats,
+  "· HVAC" badge, storefront hero photo, team photo on Nosotros, new control panel photo on
+  Servicios (full-size WebP, 1.6 MB), Instagram + Facebook icons, 71 unused photos removed.
+- Next session: write the company history (`nosotros.html`); send one test form submission;
+  optionally resize `panel-control.webp` (~2400 px) for faster loading; JSON-LD
+  `LocalBusiness`; transparent logo; hosting/domain; GitHub remote; decide on the video.
 
 ### 2026-12-07 — Social media icons
 - Instagram + Facebook icon links (inline SVG, outline style like the other site icons) in the
