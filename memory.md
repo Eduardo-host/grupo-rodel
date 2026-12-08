@@ -20,7 +20,7 @@ Log of everything done on this project. **Update after every task** (newest entr
   not yet re-tested with a submission).
 - Client contact data filled in (phone 6287-8128, ventas@rodelcr.com, hours, 20+ years,
   100+ projects). Hero photo is the storefront (`img/proyectos/local-grupo-rodel.webp`).
-- Only placeholder left: company history `[Historia de la empresa…]` (`nosotros.html`).
+- No `[…]` placeholders left on the site (company history filled in 2026-12-08).
 - Instagram + Facebook icons (brand colors) in all footers and the Contacto card.
 - `img/` now holds only what the site uses (logo, 11 WebP photos) plus the project video.
 - Claude in Chrome works when the session is started with `claude --chrome`. The extension
@@ -60,6 +60,12 @@ Log of everything done on this project. **Update after every task** (newest entr
 ---
 
 ## Log
+
+### 2026-12-08 — Company history on Nosotros
+- `nosotros.html` ("Nuestra historia"): first paragraph placeholder replaced with the client's
+  text (family business, learned electricity from their father, now run by the brothers).
+  Second paragraph ("Hoy atendemos hogares…") unchanged.
+- Last `[…]` placeholder on the site removed.
 
 ### 2026-12-07 — Session summary
 - Client updates: phone 6287-8128 / WhatsApp, ventas@rodelcr.com, hours, 20+ / 100+ stats,
