@@ -61,7 +61,8 @@ Log of everything done on this project. **Update after every task** (newest entr
 - User then swapped in an edited version (logo on the wall) as `img/proyectos/owner.jpg`
   (321 KB, **JPG, not WebP yet**) and removed the WebP copy and `img/owner.jpeg`.
   `nosotros.html` was also re-wrapped by the user's editor (formatting only).
-- To do: convert `owner.jpg` to WebP to match the other photos (rule in AGENTS.md).
+- Converted `owner.jpg` → `img/proyectos/equipo-grupo-rodel.webp` (WebP q80, 313 → 104 KB);
+  `nosotros.html` now uses the WebP. `owner.jpg` is no longer referenced (kept for now).
 
 ### 2026-12-07 — Client contact data, HVAC badge, storefront hero photo
 - All 4 pages: phone 8531-0460 → **6287-8128** (`tel:+50662878128`), every WhatsApp link →
