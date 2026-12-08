@@ -43,7 +43,6 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
 - Physical address (not on the site yet).
-- `img/owner.jpeg` was added by the user — not used yet; ask where it should go (e.g. Nosotros).
 - Social media: add icons linking to the company profiles (to do next session). Need which
   networks + URLs, and where to place them (footer / top bar) — preview before coding.
 - Git remote: none yet (repo is local only, branch `master`; `gh` CLI not installed). User will
@@ -54,6 +53,15 @@ Log of everything done on this project. **Update after every task** (newest entr
 ---
 
 ## Log
+
+### 2026-12-07 — Team photo on Nosotros
+- `nosotros.html`: replaced only the tall photo in the "Nuestra historia" mosaic
+  (was `canalizacion-bodega.webp`); the two small photos stay. Alt: "Equipo de Grupo Rodel
+  junto a dos evaporadores listos para instalar".
+- User then swapped in an edited version (logo on the wall) as `img/proyectos/owner.jpg`
+  (321 KB, **JPG, not WebP yet**) and removed the WebP copy and `img/owner.jpeg`.
+  `nosotros.html` was also re-wrapped by the user's editor (formatting only).
+- To do: convert `owner.jpg` to WebP to match the other photos (rule in AGENTS.md).
 
 ### 2026-12-07 — Client contact data, HVAC badge, storefront hero photo
 - All 4 pages: phone 8531-0460 → **6287-8128** (`tel:+50662878128`), every WhatsApp link →
