@@ -65,6 +65,10 @@ Log of everything done on this project. **Update after every task** (newest entr
   white, `.social--light` = light gray + navy icon; hover/focus = gold background, navy icon,
   2 px lift) and `.info-list__social`.
 - No JSON-LD existed, so no `sameAs` to update (noted in Pending).
+- Restyled at the user's request: buttons 48 px with 24 px icons, brand colors — Instagram
+  gradient (`--instagram` modifier) and Facebook blue #1877F2 (`--facebook`), white icons,
+  Facebook "f" filled. Hover/focus: 2 px lift + shadow + slight brightness. Same style in the
+  footer and the Contacto card (`.social--light` variant removed).
 - Checked in Chrome: icons, hover state, link targets. `AGENTS.md` updated with the links.
 
 ### 2026-12-07 — New photo for "Instalaciones eléctricas y control"
