@@ -35,6 +35,8 @@ Log of everything done on this project. **Update after every task** (newest entr
   `https://wa.me/50662878128`), email **ventas@rodelcr.com**, hours "Lunes a sábado,
   8:00 a.m. a 6:00 p.m." / "Domingo: cerrado". Service area: all of Costa Rica.
   (Old number 8531-0460 retired 2026-12-07.)
+- Social media: Instagram https://www.instagram.com/grupo_rodelcr/ · Facebook
+  https://www.facebook.com/profile.php?id=61575425633390
 - Tone: "usted".
 - Colors from the logo: navy #1F2A33, yellow #F5B82E, blue #2F6DB5, gray #8A949C.
 - Fonts: Montserrat (headings) + Inter (body).
@@ -43,8 +45,8 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
 - Physical address (not on the site yet).
-- Social media: add icons linking to the company profiles (to do next session). Need which
-  networks + URLs, and where to place them (footer / top bar) — preview before coding.
+- Structured data: no JSON-LD yet. Could add a `LocalBusiness` block (name, phone, email,
+  hours, `sameAs` with Instagram + Facebook) for better Google results.
 - Git remote: none yet (repo is local only, branch `master`; `gh` CLI not installed). User will
   create an empty GitHub repo and share the URL; don't push until they ask. Decide `master` vs `main`.
 - Hosting / domain. Once known, make `og:image` URLs absolute (link previews need full URLs).
@@ -53,6 +55,17 @@ Log of everything done on this project. **Update after every task** (newest entr
 ---
 
 ## Log
+
+### 2026-12-07 — Social media icons
+- Instagram + Facebook icon links (inline SVG, outline style like the other site icons) in the
+  footer brand column of all 4 pages, and a "Redes sociales:" row in the Contacto info card.
+- Links: `target="_blank" rel="noopener noreferrer"`, `aria-label` "Síganos en Instagram" /
+  "Síganos en Facebook"; SVGs `aria-hidden`.
+- `css/styles.css`: new `.social` / `.social__link` (40 px circles; dark footer = translucent
+  white, `.social--light` = light gray + navy icon; hover/focus = gold background, navy icon,
+  2 px lift) and `.info-list__social`.
+- No JSON-LD existed, so no `sameAs` to update (noted in Pending).
+- Checked in Chrome: icons, hover state, link targets. `AGENTS.md` updated with the links.
 
 ### 2026-12-07 — New photo for "Instalaciones eléctricas y control"
 - `img/proyectos/panel-control.jpg` (7008×4672, 3 MB) → `panel-control.webp`, resized to

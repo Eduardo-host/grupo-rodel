@@ -1479,6 +1479,43 @@ a.info-card--dark:hover {
   color: var(--color-navy);
 }
 
+.info-list__social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ---------- Social links ---------- */
+.social {
+  display: flex;
+  gap: 12px;
+}
+
+.social .social__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-text-on-dark);
+  transition: transform 0.2s var(--ease), background-color 0.2s ease, color 0.2s ease;
+}
+
+.social--light .social__link {
+  background: var(--color-light);
+  color: var(--color-navy);
+}
+
+.social .social__link:hover,
+.social .social__link:focus-visible {
+  transform: translateY(-2px);
+  background: var(--color-yellow);
+  color: var(--color-navy);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   background: var(--color-navy);

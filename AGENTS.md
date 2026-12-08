@@ -9,6 +9,10 @@ Read this file **and** `memory.md` before starting any task.
 - **Phone / WhatsApp:** 6287-8128 (Costa Rica, +506) — links `tel:+50662878128`, `https://wa.me/50662878128`.
 - **Email:** ventas@rodelcr.com (shown as a `mailto:` link).
 - **Business hours:** Lunes a sábado, 8:00 a.m. a 6:00 p.m. · Domingo: cerrado.
+- **Social media** (icons in every footer + Contacto info card, inline SVG, new tab with
+  `rel="noopener noreferrer"`):
+  - Instagram: https://www.instagram.com/grupo_rodelcr/
+  - Facebook: https://www.facebook.com/profile.php?id=61575425633390
 - **Service area:** all of Costa Rica.
 - **Services (from project photos):** electrical installations, control and distribution panels,
   commercial refrigeration (cold rooms / cámaras de frío), air conditioning, preventive and
