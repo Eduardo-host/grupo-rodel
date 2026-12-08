@@ -54,6 +54,15 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Log
 
+### 2026-12-07 — New photo for "Instalaciones eléctricas y control"
+- `img/proyectos/panel-control.jpg` (7008×4672, 3 MB) → `panel-control.webp`, resized to
+  1600 px wide, WebP q80 → 235 KB.
+- `servicios.html` (#electricidad): photo `tablero-control.webp` → `panel-control.webp`,
+  alt "Panel de control industrial con controladores PLC, fuentes de poder, switches de red y
+  borneras cableadas", width/height 1600×1067.
+- `tablero-control.webp` still used on Inicio and Nosotros. Original `panel-control.jpg` not
+  committed (left untracked in `img/proyectos/`).
+
 ### 2026-12-07 — Unused photos removed
 - Deleted 71 unused image files (user's request): the original WhatsApp photos and
   `main picture.jpeg` in `img/`, plus `img/proyectos/owner.jpg`.
