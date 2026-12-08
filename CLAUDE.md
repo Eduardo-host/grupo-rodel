@@ -3,6 +3,13 @@
 @AGENTS.md
 @memory.md
 
+## Client contact (current)
+
+- Phone / WhatsApp: **6287-8128** — `tel:+50662878128`, `https://wa.me/50662878128`.
+- Email: **ventas@rodelcr.com** (`mailto:` link).
+- Hours: Lunes a sábado, 8:00 a.m. a 6:00 p.m. · Domingo: cerrado.
+- The old number 8531-0460 is no longer used.
+
 ## Session rules
 
 - **Respond in English.** Chat replies are in English; the website text stays in Spanish (see AGENTS.md).

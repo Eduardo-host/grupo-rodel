@@ -6,7 +6,9 @@ Read this file **and** `memory.md` before starting any task.
 ## Project
 
 - **Client:** Grupo Rodel S.A.
-- **Phone / WhatsApp:** 8531-0460 (Costa Rica, +506).
+- **Phone / WhatsApp:** 6287-8128 (Costa Rica, +506) — links `tel:+50662878128`, `https://wa.me/50662878128`.
+- **Email:** ventas@rodelcr.com (shown as a `mailto:` link).
+- **Business hours:** Lunes a sábado, 8:00 a.m. a 6:00 p.m. · Domingo: cerrado.
 - **Service area:** all of Costa Rica.
 - **Services (from project photos):** electrical installations, control and distribution panels,
   commercial refrigeration (cold rooms / cámaras de frío), air conditioning, preventive and
@@ -70,7 +72,7 @@ Every page shares the same header (logo + menu) and footer.
   H3 1.25–1.5rem; small text 0.875rem. Line height 1.6 for body.
 - **Buttons:** rounded (8px), yellow primary with navy text, outline secondary; hover lift +
   shadow, smooth transitions (200–300ms). Respect `prefers-reduced-motion`.
-- **Floating WhatsApp button** on every page linking to `https://wa.me/50685310460`.
+- **Floating WhatsApp button** on every page linking to `https://wa.me/50662878128`.
 
 ## Code rules
 
@@ -88,7 +90,7 @@ Every page shares the same header (logo + menu) and footer.
 ## Content rules
 
 - Correct Spanish orthography: accents (á, é, í, ó, ú), ñ, ¿ ? and ¡ !.
-- Phone displayed as **8531-0460**; currency (if any) in colones (₡).
+- Phone displayed as **6287-8128**; currency (if any) in colones (₡).
 
 ## Project structure
 

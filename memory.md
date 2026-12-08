@@ -18,9 +18,9 @@ Log of everything done on this project. **Update after every task** (newest entr
   gallery, and contact form.
 - Project photos are WebP. Contact form sends email via Web3Forms (tested, working; new key
   not yet re-tested with a submission).
-- Before publishing, fill in the placeholders: `[XX]` years and `[XXX]` projects (`index.html`),
-  `[CORREO]` (all footers + `contacto.html`), business hours (`contacto.html`, all footers),
-  company history (`nosotros.html`).
+- Client contact data filled in (phone 6287-8128, ventas@rodelcr.com, hours, 20+ years,
+  100+ projects). Hero photo is the storefront (`img/proyectos/local-grupo-rodel.webp`).
+- Only placeholder left: company history `[Historia de la empresa…]` (`nosotros.html`).
 
 ## Decisions taken
 
@@ -29,9 +29,12 @@ Log of everything done on this project. **Update after every task** (newest entr
   v1 uses **no libraries**: scroll animations and the lightbox are written in vanilla JS.
 - Contact form sends by email through **Web3Forms** (fetch, no page reload). Access key is in
   `js/main.js` (`WEB3FORMS_ACCESS_KEY`) — Web3Forms keys are public by design, not a secret.
-  Subject: "Nueva cotización - Grupo Rodel CR". On error it offers a WhatsApp link (8531-0460).
+  Subject: "Nueva cotización - Grupo Rodel CR". On error it offers a WhatsApp link (6287-8128).
 - Pages: Inicio, Servicios, Nosotros, Contacto.
-- Company: Grupo Rodel S.A., phone 8531-0460, service area: all of Costa Rica.
+- Company: Grupo Rodel S.A., phone/WhatsApp **6287-8128** (`tel:+50662878128`,
+  `https://wa.me/50662878128`), email **ventas@rodelcr.com**, hours "Lunes a sábado,
+  8:00 a.m. a 6:00 p.m." / "Domingo: cerrado". Service area: all of Costa Rica.
+  (Old number 8531-0460 retired 2026-12-07.)
 - Tone: "usted".
 - Colors from the logo: navy #1F2A33, yellow #F5B82E, blue #2F6DB5, gray #8A949C.
 - Fonts: Montserrat (headings) + Inter (body).
@@ -39,7 +42,8 @@ Log of everything done on this project. **Update after every task** (newest entr
 ## Pending decisions
 
 - Logo has a light-gray background (JPEG) — a transparent PNG/SVG version would look better.
-- Email address, physical address, business hours.
+- Physical address (not on the site yet).
+- `img/owner.jpeg` was added by the user — not used yet; ask where it should go (e.g. Nosotros).
 - Social media: add icons linking to the company profiles (to do next session). Need which
   networks + URLs, and where to place them (footer / top bar) — preview before coding.
 - Git remote: none yet (repo is local only, branch `master`; `gh` CLI not installed). User will
@@ -50,6 +54,20 @@ Log of everything done on this project. **Update after every task** (newest entr
 ---
 
 ## Log
+
+### 2026-12-07 — Client contact data, HVAC badge, storefront hero photo
+- All 4 pages: phone 8531-0460 → **6287-8128** (`tel:+50662878128`), every WhatsApp link →
+  `https://wa.me/50662878128` (floating button, hero button, Contacto header button, footers,
+  info card, form error message), meta descriptions updated.
+- `[CORREO]` → `ventas@rodelcr.com` as `mailto:` link (footers + Contacto). Client first sent
+  two emails, then confirmed ventas@ only.
+- Hours: "Lunes a sábado, 8:00 a.m. a 6:00 p.m." / "Domingo: cerrado" (footers + Contacto).
+- `index.html`: badge "ELECTRICIDAD · REFRIGERACIÓN · CLIMATIZACIÓN · HVAC"; stats 20+ años,
+  100+ proyectos; hero photo → `img/proyectos/local-grupo-rodel.webp` (from
+  `img/main picture.jpeg`, WebP q80, 301 → 228 KB); float card text → "Grupo Rodel S.A. /
+  Electricidad, refrigeración y A/C".
+- `AGENTS.md`, `CLAUDE.md`: new phone, email, hours. Web3Forms key/recipient untouched.
+- Old log entries below still mention 8531-0460 — kept as history.
 
 ### 2026-12-06 — Servicios heading text
 - `servicios.html`: heading "Instalaciones eléctricas y tableros" → "Instalaciones eléctricas y control"
