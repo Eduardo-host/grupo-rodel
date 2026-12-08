@@ -60,8 +60,12 @@ Log of everything done on this project. **Update after every task** (newest entr
 - `servicios.html` (#electricidad): photo `tablero-control.webp` → `panel-control.webp`,
   alt "Panel de control industrial con controladores PLC, fuentes de poder, switches de red y
   borneras cableadas", width/height 1600×1067.
-- `tablero-control.webp` still used on Inicio and Nosotros. Original `panel-control.jpg` not
-  committed (left untracked in `img/proyectos/`).
+- `tablero-control.webp` still used on Inicio and Nosotros.
+- Then, at the user's request: replaced the resized WebP with the original JPG, and then
+  converted that JPG to WebP **at full size** (7008×4672, q80, 3036 → 1664 KB). The section
+  now uses `panel-control.webp`. Not resized (user kept full resolution) — heaviest image on
+  the site; could be resized to ~2400 px later if load time matters.
+- `panel-control.jpg` original deleted (sent to the Windows Recycle Bin; it was never committed).
 
 ### 2026-12-07 — Unused photos removed
 - Deleted 71 unused image files (user's request): the original WhatsApp photos and
