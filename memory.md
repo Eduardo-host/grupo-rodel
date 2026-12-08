@@ -54,6 +54,14 @@ Log of everything done on this project. **Update after every task** (newest entr
 
 ## Log
 
+### 2026-12-07 — Unused photos removed
+- Deleted 71 unused image files (user's request): the original WhatsApp photos and
+  `main picture.jpeg` in `img/`, plus `img/proyectos/owner.jpg`.
+- Kept: `img/logo.jpeg`, the 10 WebP photos the site uses, and the project video
+  (`img/WhatsApp Video ... .mp4`, still a pending decision).
+- All deleted files can be restored from git history (commit `03bdf4f` or earlier).
+- New photos from now on: keep the original only until it's converted to WebP and committed.
+
 ### 2026-12-07 — Team photo on Nosotros
 - `nosotros.html`: replaced only the tall photo in the "Nuestra historia" mosaic
   (was `canalizacion-bodega.webp`); the two small photos stay. Alt: "Equipo de Grupo Rodel
